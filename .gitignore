@@ -15,7 +15,7 @@ node_modules
 .env
 .env.*
 !.env.example
-*.db
+.db
 *.db-journal
 
 # testing
