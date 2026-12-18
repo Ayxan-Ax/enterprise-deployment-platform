@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+
 const crypto = require("crypto");
 
 const body = JSON.stringify({
