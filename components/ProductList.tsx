@@ -3,6 +3,7 @@
 import { useState } from "react";
 import useSWR, { useSWRConfig } from "swr";
 import { fetcher } from "@/lib/fetcher";
+import { AdminOnly } from "@/components/AdminOnly";
 
 type Product = { id: number; name: string; price: number; stock: number };
 type Data = { items: Product[]; total: number };
@@ -28,7 +29,6 @@ export function ProductList() {
     fetcher
   );
 
-  // Eyni adlı məhsulları bir kartda qruplaşdırırıq (böyük-kiçik hərf fərqi olmadan)
   const groupedProducts: GroupedProduct[] = Object.values(
     (data?.items ?? []).reduce<Record<string, GroupedProduct>>((acc, p) => {
       const key = p.name.trim().toLowerCase();
@@ -87,6 +87,7 @@ export function ProductList() {
 
   return (
     <div className="my-4">
+      <AdminOnly>
       <form
         onSubmit={add}
         className="flex flex-wrap items-center gap-2 p-4 border border-gray-300 rounded-sm my-3"
@@ -116,6 +117,7 @@ export function ProductList() {
         </button>
         {formError && <p className="w-full text-red-500 text-sm">{formError}</p>}
       </form>
+      </AdminOnly>
 
       <div className="flex items-center justify-between gap-3 my-3">
         <input
