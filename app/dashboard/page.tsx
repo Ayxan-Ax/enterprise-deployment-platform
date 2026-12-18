@@ -13,7 +13,7 @@ export default function DashboardPage() {
           <div>
             <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
             <p className="text-sm text-gray-500">
-              Məhsullar, sifarişlər və fəaliyyət tarixçəsi
+              menim shoping web sehfeme xos geldin
             </p>
           </div>
           <UserBar />
