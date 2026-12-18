@@ -6,5 +6,9 @@ const db = createClient({
   url: process.env.TURSO_DATABASE_URL,
   authToken: process.env.TURSO_AUTH_TOKEN,
 });
-await db.executeMultiple(readFileSync("init.sql", "utf8"));
-console.log("done");
+
+const sql = readFileSync("init.sql", "utf8").replace(/^\uFEFF/, "");
+await db.executeMultiple(sql);
+
+const r = await db.execute("select name from sqlite_master where type='table'");
+console.log(r.rows.map((x) => x.name));
