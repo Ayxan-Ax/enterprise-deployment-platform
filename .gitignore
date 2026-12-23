@@ -53,3 +53,5 @@ next-env.d.ts
 .windsurf
 AGENTS.md
 skills-lock.json
+.vercel
+.env*
