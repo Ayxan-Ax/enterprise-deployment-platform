@@ -7,8 +7,9 @@ import { AdminOnly } from "@/components/AdminOnly";
 
 export default function DashboardPage() {
   return (
-    <main className="min-h-screen bg-gray-50 text-black py-8 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-6xl space-y-6">
+    <main className="min-h-screen text-black py-8 px-4 sm:px-6 lg:px-8">
+    <div className="mx-auto my-4 max-w-6xl rounded-2xl bg-white p-6 shadow-sm">
+
         <header className="flex items-center justify-between border-b border-gray-200 pb-4">
           <div>
             <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
