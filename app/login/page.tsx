@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useAuth } from "@/lib/contexts/AuthContext";
 
-
 export default function LoginPage() {
   const { login } = useAuth();
   const [email, setEmail] = useState("");
@@ -21,11 +20,8 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center text-black">
-<form
-  onSubmit={handleSubmit}
-  className="w-full max-w-sm flex flex-col gap-3 p-6 rounded-2xl bg-white shadow-lg border border-gray-200"
->
+    <main className="min-h-screen flex items-center justify-center bg-white text-black">
+      <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col gap-3 p-6 border border-gray-300 rounded-sm">
         <h1 className="text-xl font-bold text-center">Daxil ol</h1>
         <input
           type="email"
