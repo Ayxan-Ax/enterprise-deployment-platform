@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -12,10 +10,14 @@
 
 node_modules
 .next
+
+# env files (the example file is kept in the repo)
 .env
 .env.*
 !.env.example
-.db
+
+# local databases
+*.db
 *.db-journal
 
 # testing
@@ -38,9 +40,6 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-
 # vercel
 .vercel
 
@@ -48,9 +47,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# generated / local tooling
 /generated/prisma
-
 .claude
 .windsurf
 AGENTS.md
 skills-lock.json
+.vercel
+.env*
