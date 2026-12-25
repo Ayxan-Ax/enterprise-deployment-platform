@@ -28,8 +28,8 @@ export default function RegisterPage() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center text-black">
-     <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col gap-3 p-6 rounded-2xl bg-white shadow-lg border border-gray-200">
+    <main className="min-h-screen flex items-center justify-center bg-white text-black">
+      <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col gap-3 p-6 border border-gray-300 rounded-sm">
         <h1 className="text-xl font-bold text-center">Qeydiyyat</h1>
         <input
           value={name}
